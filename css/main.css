@@ -82,6 +82,14 @@ body {
 .navigation-menu a:active {
   color: green;
 }
+/* ------------------- Live Clock --------------------- */
+.live-clock {
+  text-align: center;
+  font-weight: bold;
+  color: rgb(5, 215, 166);
+  font-size: 1.2rem;
+  margin-top: 10px; /* optional spacing */
+}
 
 /* ------------------- Store & Instructional Info --------------------- */
 .page-info {
